@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Abstract connected profiles">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131722"/>
+      <stop offset=".5" stop-color="#2F6BFF"/>
+      <stop offset="1" stop-color="#C7FF1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#090B10"/>
+  <rect width="1200" height="760" fill="url(#bg)" opacity=".72"/>
+  <g stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" opacity=".65">
+    <path d="M250 200 485 350 700 190 925 410 680 565 485 350"/>
+    <path d="M250 200 680 565M700 190 485 350 925 410"/>
+  </g>
+  <g>
+    <circle cx="250" cy="200" r="78" fill="#090B10" stroke="#C7FF1A" stroke-width="8"/>
+    <circle cx="485" cy="350" r="96" fill="#F8FAFC" opacity=".94"/>
+    <circle cx="700" cy="190" r="82" fill="#8B5CF6"/>
+    <circle cx="925" cy="410" r="90" fill="#FF6B6B"/>
+    <circle cx="680" cy="565" r="72" fill="#2F6BFF"/>
+  </g>
+  <g fill="#090B10" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="900" text-anchor="middle">
+    <text x="250" y="215" fill="#C7FF1A">AS</text>
+    <text x="485" y="365">BC</text>
+    <text x="700" y="205" fill="#F8FAFC">CM</text>
+    <text x="925" y="425" fill="#F8FAFC">DR</text>
+    <text x="680" y="580" fill="#F8FAFC">GT</text>
+  </g>
+</svg>

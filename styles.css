@@ -1,0 +1,9 @@
+/* Nexo UI stylesheet index.
+   Cada arquivo abaixo cuida de uma responsabilidade visual especifica. */
+@import url("./styles/00-tokens.css");
+@import url("./styles/01-layout.css");
+@import url("./styles/02-components.css");
+@import url("./styles/03-feed.css");
+@import url("./styles/04-profile.css");
+@import url("./styles/05-academic.css");
+@import url("./styles/06-responsive.css");

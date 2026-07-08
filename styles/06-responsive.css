@@ -1,0 +1,247 @@
+/* ==========================================================================
+   06. Responsividade e ajustes de telas menores
+   ========================================================================== */
+@media (max-width: 1180px) {
+  .app-shell {
+    grid-template-columns: 248px minmax(0, 1fr);
+  }
+
+  .detail-panel {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .identity-card,
+  .model-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .identity-card {
+    width: min(480px, 100%);
+  }
+
+  .identity-copy,
+  .identity-panel {
+    text-align: center;
+  }
+
+  .identity-brand,
+  .identity-steps,
+  .identity-metrics {
+    justify-content: center;
+  }
+
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-bottom: 92px;
+  }
+
+  .sidebar,
+  .detail-panel {
+    position: relative;
+    top: auto;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .sidebar {
+    order: 2;
+    padding: 0;
+    border-width: 0;
+    background: transparent;
+    backdrop-filter: none;
+  }
+
+  .workspace {
+    order: 0;
+    width: 100%;
+    padding: 16px;
+  }
+
+  .detail-panel {
+    display: block;
+    order: 1;
+    padding: 16px;
+    border-width: 1px 0 0;
+  }
+
+  .sidebar .brand,
+  .sidebar .field-label,
+  .sidebar .custom-select,
+  .stats-panel {
+    display: none;
+  }
+
+  .nav {
+    position: fixed;
+    right: 12px;
+    bottom: max(8px, env(safe-area-inset-bottom));
+    left: 12px;
+    z-index: 80;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 6px;
+    border: 1px solid var(--nx-border-strong);
+    border-radius: 24px;
+    background: rgba(7, 9, 15, .9);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .45);
+    backdrop-filter: blur(18px);
+  }
+
+  .nav-button {
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    min-height: 50px;
+    padding: 5px 6px;
+    border-radius: 18px;
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .nav-button.active {
+    background: rgba(47, 107, 255, .24);
+  }
+
+  .nav-icon {
+    width: 20px;
+    height: 20px;
+    flex-basis: 20px;
+  }
+
+  .query-controls,
+  .user-form,
+  .user-list,
+  .profile-post-grid,
+  .profile-comment-grid,
+  .connection-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .identity-gate {
+    padding: 12px;
+  }
+
+  .identity-card {
+    gap: 12px;
+  }
+
+  .identity-copy,
+  .identity-panel {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .identity-copy h1 {
+    font-size: clamp(38px, 14vw, 56px);
+  }
+
+  .topbar,
+  .section-toolbar,
+  .section-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .topbar h1 {
+    font-size: clamp(30px, 11vw, 42px);
+  }
+
+  .topbar-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .status-pill {
+    justify-content: center;
+  }
+
+  .metric-grid,
+  .schema-grid,
+  .architecture-grid,
+  .five-v-grid,
+  .profile-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav {
+    right: 10px;
+    bottom: max(6px, env(safe-area-inset-bottom));
+    left: 10px;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 22px;
+  }
+
+  .nav-button {
+    min-height: 48px;
+    padding-inline: 4px;
+  }
+
+  .nav-button span {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .social-rail {
+    grid-auto-columns: 88px;
+  }
+
+  .story-node {
+    min-height: 104px;
+    padding: 10px 7px;
+  }
+
+  .composer-footer,
+  .post-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .post-actions .inline-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+
+  .post-actions > button,
+  .primary-button,
+  .secondary-button,
+  .ghost-button,
+  .chip-button,
+  .icon-button {
+    width: 100%;
+  }
+
+  .post-head,
+  .profile-identity {
+    grid-template-columns: 1fr;
+  }
+
+  .score-pill {
+    justify-self: start;
+  }
+
+  .post-media {
+    margin-inline: 12px;
+    max-height: 300px;
+  }
+
+  .profile-cover {
+    height: 150px;
+  }
+
+  .profile-avatar {
+    width: 88px;
+    height: 88px;
+    flex-basis: 88px;
+  }
+}

@@ -1,0 +1,108 @@
+/* ==========================================================================
+   00. Design tokens, reset e base tipografica
+   ========================================================================== */
+:root {
+  --nx-ink: #07090f;
+  --nx-bg: #0a0d14;
+  --nx-surface: #111722;
+  --nx-surface-2: #151d2b;
+  --nx-surface-3: #1b2638;
+  --nx-signal: #2f6bff;
+  --nx-lime: #c7ff1a;
+  --nx-coral: #ff6b6b;
+  --nx-violet: #8b5cf6;
+  --nx-white: #f8fafc;
+  --nx-text: #e5edf8;
+  --nx-gray: #94a3b8;
+  --nx-muted: #64748b;
+  --nx-border: rgba(148, 163, 184, .18);
+  --nx-border-strong: rgba(148, 163, 184, .3);
+  --nx-gradient-main: linear-gradient(135deg, #2f6bff 0%, #8b5cf6 52%, #ff6b6b 100%);
+  --nx-gradient-lime: linear-gradient(135deg, #c7ff1a 0%, #2f6bff 100%);
+  --nx-card-shadow: 0 18px 48px rgba(0, 0, 0, .28);
+  --nx-soft-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+  --font-body: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  color-scheme: dark;
+  background: var(--nx-ink);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--nx-text);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(47, 107, 255, .18), transparent 28rem),
+    radial-gradient(circle at 92% 8%, rgba(139, 92, 246, .16), transparent 30rem),
+    linear-gradient(180deg, #0d111c 0%, var(--nx-bg) 42%, #06080d 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+.brand strong,
+.author-name,
+.score-pill,
+.metric-card strong,
+.profile-stat-card strong {
+  font-family: var(--font-display);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(199, 255, 26, .72);
+  outline-offset: 2px;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.ui-icon,
+.nav-icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+.muted,
+.meta {
+  color: var(--nx-gray);
+}
+
+.eyebrow,
+.field-label {
+  margin: 0 0 8px;
+  color: var(--nx-lime);
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}

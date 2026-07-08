@@ -1,0 +1,198 @@
+/* ==========================================================================
+   04. Perfil social: capa, metricas, grades e conexoes
+   ========================================================================== */
+.profile-hero {
+  overflow: hidden;
+  border: 1px solid var(--nx-border);
+  border-radius: 24px;
+  background: rgba(17, 23, 34, .82);
+  box-shadow: var(--nx-card-shadow);
+}
+
+.profile-cover {
+  height: 190px;
+  background:
+    linear-gradient(135deg, rgba(47, 107, 255, .7), rgba(139, 92, 246, .58), rgba(255, 107, 107, .42)),
+    url("../assets/post-network.svg") center / cover;
+}
+
+.profile-identity {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: end;
+  gap: 18px;
+  padding: 0 22px 18px;
+  margin-top: -52px;
+}
+
+.profile-title-block h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.02;
+}
+
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 22px 22px;
+}
+
+.profile-stat-card {
+  display: grid;
+  gap: 4px;
+  padding: 15px;
+  border: 1px solid var(--nx-border);
+  border-radius: 18px;
+  color: var(--nx-white);
+  background: rgba(7, 9, 15, .38);
+}
+
+button.profile-stat-card {
+  text-align: left;
+}
+
+.profile-stat-card.active,
+.profile-stat-card:hover {
+  border-color: rgba(199, 255, 26, .52);
+  background: rgba(199, 255, 26, .07);
+}
+
+.profile-stat-card strong {
+  font-size: 28px;
+}
+
+.profile-stat-card span {
+  color: var(--nx-gray);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.profile-section {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+
+.profile-post-grid,
+.profile-comment-grid,
+.connection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.profile-post-tile {
+  overflow: hidden;
+  border: 1px solid var(--nx-border);
+  border-radius: 20px;
+  background: rgba(7, 9, 15, .36);
+  transition: transform .18s ease, border-color .18s ease;
+}
+
+.profile-post-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--nx-border-strong);
+}
+
+.profile-post-media {
+  position: relative;
+  height: 190px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #0b1019;
+}
+
+.profile-post-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.profile-post-media .ui-icon {
+  width: 34px;
+  height: 34px;
+}
+
+.profile-post-copy {
+  padding: 13px;
+}
+
+.profile-post-copy p,
+.profile-comment-tile p {
+  margin: 0 0 12px;
+  color: var(--nx-text);
+  line-height: 1.5;
+}
+
+.profile-post-meta {
+  display: flex;
+  gap: 10px;
+  color: var(--nx-gray);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.profile-post-meta .ui-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.profile-comment-tile {
+  padding: 14px;
+  border: 1px solid var(--nx-border);
+  border-radius: 18px;
+  background: rgba(7, 9, 15, .36);
+}
+
+.profile-comment-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.profile-comment-origin {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--nx-lime);
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.connection-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+}
+
+.connection-user {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 10px;
+}
+
+.connection-user span {
+  display: grid;
+  min-width: 0;
+}
+
+.connection-user strong,
+.connection-user small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.connection-user small {
+  color: var(--nx-gray);
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nexo - Rede Social</title>
+    <link rel="icon" href="assets/logonexo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <section id="identityGate" class="identity-gate" aria-label="Login Nexo"></section>
+
+    <div class="app-shell is-hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <img class="brand-mark" src="assets/logonexo.png" alt="Logo Nexo">
+          <div>
+            <strong>Nexo</strong>
+            <span>Rede social inteligente</span>
+          </div>
+        </div>
+
+        <label class="field-label" id="identityDropdownLabel">Minha conta</label>
+        <div id="currentUserSelect" class="custom-select" aria-labelledby="identityDropdownLabel"></div>
+
+        <nav class="nav" aria-label="Principal">
+          <button class="nav-button active" data-view="feed" type="button" title="Feed">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h10.5M5 12h14M5 18.5h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Feed</span>
+          </button>
+          <button class="nav-button" data-view="usuarios" type="button" title="Usuarios">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 19c0-2.2-1.8-4-4-4H8c-2.2 0-4 1.8-4 4M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM19 20v-1.5a3.5 3.5 0 0 0-2.4-3.3M16 4.2a3.5 3.5 0 0 1 0 6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Pessoas</span>
+          </button>
+          <button class="nav-button" data-view="consultas" type="button" title="Descobrir">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11h6M9 15h6M8 3h8l4 4v14H4V3h4ZM16 3v5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Descobrir</span>
+          </button>
+          <button class="nav-button" data-view="modelagem" type="button" title="Rede">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10M8 17h8M7 7l4 10M17 7l-4 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="7" cy="7" r="3" fill="currentColor"/><circle cx="17" cy="7" r="3" fill="currentColor"/><circle cx="12" cy="17" r="3" fill="currentColor"/></svg>
+            <span>Rede</span>
+          </button>
+        </nav>
+
+        <div id="statsPanel" class="stats-panel"></div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Nexo social</p>
+            <h1 id="viewTitle">Feed</h1>
+          </div>
+          <div class="topbar-actions">
+            <span id="neo4jStatus" class="status-pill neo4j-status">Modo local</span>
+          </div>
+        </header>
+
+        <section id="appView" class="view-area" aria-live="polite"></section>
+      </main>
+
+      <aside id="detailPanel" class="detail-panel"></aside>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

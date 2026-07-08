@@ -1,0 +1,14 @@
+{
+  "name": "nexo-rede-social-neo4j",
+  "version": "1.0.0",
+  "description": "Rede social simplificada com Neo4j Aura.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check:aura": "node scripts/check-aura.js",
+    "seed:aura": "node scripts/seed-aura.js"
+  },
+  "dependencies": {
+    "neo4j-driver": "^6.1.0"
+  }
+}

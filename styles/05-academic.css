@@ -1,0 +1,130 @@
+/* ==========================================================================
+   05. Telas academicas: consultas, modelagem e arquitetura distribuida
+   ========================================================================== */
+.query-panel,
+.user-tools,
+.model-layout {
+  display: grid;
+  gap: 16px;
+}
+
+.query-panel,
+.user-tools {
+  padding: 16px;
+}
+
+.query-panel h2,
+.model-copy h2 {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 32px);
+}
+
+.query-controls,
+.user-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.user-form {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+}
+
+.user-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.user-row {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+}
+
+.model-hero {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 16px;
+}
+
+.model-stage,
+.model-copy {
+  padding: 16px;
+}
+
+.model-diagram {
+  width: 100%;
+  min-height: 360px;
+  overflow: visible;
+}
+
+.diagram-link {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.diagram-label {
+  fill: var(--nx-white);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.diagram-node text {
+  fill: #090b10;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.node-user-fill {
+  fill: var(--nx-lime);
+}
+
+.node-post-fill {
+  fill: var(--nx-signal);
+}
+
+.node-comment-fill {
+  fill: var(--nx-coral);
+}
+
+.model-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.schema-chip strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.schema-chip code,
+.architecture-card code {
+  color: var(--nx-lime);
+}
+
+.architecture-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.architecture-card p,
+.five-v-grid span {
+  color: var(--nx-gray);
+  line-height: 1.55;
+}
+
+.five-v-grid div {
+  border: 1px solid var(--nx-border);
+  border-radius: 16px;
+  background: rgba(9, 11, 16, .42);
+}
+
+.five-v-grid strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--nx-lime);
+}

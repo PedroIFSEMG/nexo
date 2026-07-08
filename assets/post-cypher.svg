@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Abstract query interface">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090B10"/>
+      <stop offset=".55" stop-color="#131722"/>
+      <stop offset="1" stop-color="#2F6BFF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C7FF1A"/>
+      <stop offset="1" stop-color="#2F6BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="120" y="105" width="960" height="550" rx="34" fill="#131722" stroke="#2A3142" stroke-width="4"/>
+  <g font-family="Consolas, monospace" font-size="42" font-weight="700">
+    <text x="180" y="210" fill="#C7FF1A">MATCH</text>
+    <text x="355" y="210" fill="#F8FAFC">(u)-[:SEGUE]-&gt;(a)</text>
+    <text x="180" y="305" fill="#8B5CF6">RETURN</text>
+    <text x="380" y="305" fill="#F8FAFC">post, curtidas, comentarios</text>
+    <text x="180" y="400" fill="#FF6B6B">ORDER</text>
+    <text x="350" y="400" fill="#F8FAFC">BY grafo.score DESC</text>
+  </g>
+  <path d="M180 500H840" stroke="url(#line)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="930" cy="500" r="64" fill="#C7FF1A"/>
+  <circle cx="930" cy="500" r="24" fill="#090B10"/>
+</svg>

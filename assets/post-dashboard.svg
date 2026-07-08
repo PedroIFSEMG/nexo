@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Abstract social dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090B10"/>
+      <stop offset=".4" stop-color="#131722"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="110" y="95" width="980" height="570" rx="42" fill="#131722" stroke="#2A3142" stroke-width="4"/>
+  <rect x="165" y="150" width="390" height="205" rx="28" fill="#2F6BFF"/>
+  <rect x="610" y="150" width="425" height="205" rx="28" fill="#090B10" stroke="#2A3142" stroke-width="4"/>
+  <rect x="165" y="410" width="250" height="170" rx="28" fill="#C7FF1A"/>
+  <rect x="455" y="410" width="250" height="170" rx="28" fill="#FF6B6B"/>
+  <rect x="745" y="410" width="290" height="170" rx="28" fill="#8B5CF6"/>
+  <g fill="none" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" opacity=".82">
+    <path d="M215 260h240M215 305h170"/>
+    <path d="M665 245h310M665 295h210"/>
+  </g>
+  <circle cx="290" cy="495" r="42" fill="#090B10"/>
+  <circle cx="580" cy="495" r="42" fill="#F8FAFC"/>
+  <circle cx="890" cy="495" r="42" fill="#C7FF1A"/>
+</svg>

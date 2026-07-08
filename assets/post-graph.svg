@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Abstract social graph">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F6BFF"/>
+      <stop offset=".52" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" fill="#090B10"/>
+  <rect width="1200" height="760" fill="url(#bg)" opacity=".88"/>
+  <g opacity=".28" stroke="#F8FAFC" stroke-width="2">
+    <path d="M130 600C260 420 370 420 520 260S850 160 1060 90"/>
+    <path d="M120 160C330 230 430 490 650 410S910 220 1100 310"/>
+    <path d="M220 690C420 560 620 660 790 510S920 260 1040 170"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="190" cy="210" r="42" fill="#C7FF1A"/>
+    <circle cx="430" cy="500" r="58" fill="#F8FAFC" opacity=".92"/>
+    <circle cx="620" cy="300" r="64" fill="#090B10" opacity=".88"/>
+    <circle cx="805" cy="530" r="50" fill="#C7FF1A"/>
+    <circle cx="990" cy="220" r="72" fill="#F8FAFC" opacity=".88"/>
+  </g>
+  <g fill="none" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round" opacity=".82">
+    <path d="M190 210 430 500 620 300 990 220 805 530 430 500"/>
+  </g>
+</svg>

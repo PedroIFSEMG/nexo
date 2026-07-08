@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Abstract intelligence pulse">
+  <defs>
+    <radialGradient id="pulse" cx=".5" cy=".5" r=".65">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset=".32" stop-color="#8B5CF6"/>
+      <stop offset=".65" stop-color="#2F6BFF"/>
+      <stop offset="1" stop-color="#090B10"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#pulse)"/>
+  <g fill="none" stroke="#F8FAFC" stroke-width="3" opacity=".32">
+    <circle cx="600" cy="380" r="110"/>
+    <circle cx="600" cy="380" r="190"/>
+    <circle cx="600" cy="380" r="280"/>
+  </g>
+  <g stroke="#C7FF1A" stroke-width="7" stroke-linecap="round">
+    <path d="M600 170v85M600 505v85M390 380h85M725 380h85"/>
+    <path d="M452 232l60 60M688 468l60 60M452 528l60-60M688 292l60-60"/>
+  </g>
+  <circle cx="600" cy="380" r="98" fill="#090B10" stroke="#F8FAFC" stroke-width="7"/>
+  <path d="M555 380c0-48 90-48 90 0s-90 48-90 0Z" fill="#C7FF1A"/>
+</svg>
