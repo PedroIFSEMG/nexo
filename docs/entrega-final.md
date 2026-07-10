@@ -11,6 +11,11 @@ O objetivo da Nexo é aplicar, em um sistema funcional de rede social, os concei
 
 Este documento é autossuficiente e reúne os detalhes das Etapas 1 a 5, além do roteiro da apresentação final.
 
+## Acesso ao projeto
+
+- **Repositório:** [PedroIFSEMG/nexo](https://github.com/PedroIFSEMG/nexo.git)
+- **Aplicação hospedada:** [https://nexo-production-e55d.up.railway.app/](https://nexo-production-e55d.up.railway.app/)
+
 ---
 
 # Parte I — Fundamentos da ferramenta

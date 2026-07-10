@@ -2,6 +2,9 @@
 
 Projeto pratico de Banco de Dados NoSQL orientado a grafos. A entrega contem documentacao, scripts Cypher para Neo4j e uma interface web funcional.
 
+**Repositório:** [PedroIFSEMG/nexo](https://github.com/PedroIFSEMG/nexo.git)
+**Aplicação hospedada:** [nexo-production-e55d.up.railway.app](https://nexo-production-e55d.up.railway.app/)
+
 ## Como abrir a interface
 
 Modo conectado ao Neo4j Aura:
