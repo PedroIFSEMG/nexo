@@ -79,4 +79,14 @@ export function profilePosts(userId) {
     .sort((a, b) => new Date(b.criadoEm) - new Date(a.criadoEm));
 }
 
+export function searchUsers(term) {
+  const normalized = String(term || "").trim().toLocaleLowerCase("pt-BR");
+  if (!normalized) return db.users;
+
+  return db.users.filter((user) => (
+    [user.nome, user.username, user.email, user.cidade]
+      .some((value) => String(value || "").toLocaleLowerCase("pt-BR").includes(normalized))
+  ));
+}
+
 export { postImageUrl };

@@ -22,12 +22,23 @@
 .query-controls,
 .user-form {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 12px;
 }
 
 .user-form {
   grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+}
+
+.query-summary {
+  margin: -6px 0 0;
+  color: var(--nx-gray);
+  font-size: 14px;
+}
+
+.result-table-wrap {
+  overflow-x: auto;
+  border-radius: 14px;
 }
 
 .user-list {

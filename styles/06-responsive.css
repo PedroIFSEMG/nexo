@@ -131,6 +131,10 @@
   }
 
   .identity-card {
+    width: 100%;
+  }
+
+  .identity-card {
     gap: 12px;
   }
 

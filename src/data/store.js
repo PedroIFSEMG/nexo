@@ -13,6 +13,7 @@ export const state = {
   profileConnectionView: "followers",
   queryUserId: "u01",
   queryPostId: "p01",
+  querySearchTerm: "",
   dataSource: "local",
   neo4jStatus: "Modo local"
 };

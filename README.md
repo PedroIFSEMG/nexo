@@ -17,11 +17,11 @@ Modo local para apresentacao sem internet/senha:
 
 ## Neo4j Aura
 
-Configuracao usada pelo projeto:
+Crie `.env` a partir de `.env.example` e informe as credenciais da sua instância:
 
 ```env
-NEO4J_URI=neo4j+s://5933edbc.databases.neo4j.io
-NEO4J_USER=5933edbc
+NEO4J_URI=neo4j+s://<id-da-instancia>.databases.neo4j.io
+NEO4J_USERNAME=<usuario>
 NEO4J_PASSWORD=<password>
 NEO4J_DATABASE=neo4j
 PORT=3000
@@ -49,6 +49,7 @@ O driver fica no backend Node. O navegador consome `/api/social-data`, `/api/pos
 - Comentarios em posts
 - Listagem de posts por usuario
 - Listagem de comentarios por post
+- Busca de usuarios por nome, username, email ou cidade
 - Visualizacao da modelagem em grafo
 - Visualizacao da arquitetura distribuida
 - Analise dos 5Vs
@@ -83,83 +84,29 @@ senha: nexo123
 |   +-- 04_operacoes.cypher
 |   +-- 05_validacao.cypher
 +-- docs/
+|   +-- README.md
+|   +-- entrega-01-fundamentos.md
+|   +-- entrega-02-modelagem.md
+|   +-- entrega-03-base-funcional.md
+|   +-- entrega-04-consultas-operacoes.md
+|   +-- entrega-05-arquitetura-distribuida.md
+|   +-- entrega-final.md
 |   +-- identidade-visual.md
-|   +-- modelagem.md
-|   +-- entrega-final-notion.md
 +-- scripts/
 |   +-- check-aura.js
 |   +-- seed-aura.js
 +-- README.md
 ```
 
-## Entrega 2: Modelagem da Rede Social
+## Documentação das entregas
 
-Arquivo principal: `docs/modelagem.md`.
-Identidade visual: `docs/identidade-visual.md`.
+A documentação foi organizada por etapa em [`docs/README.md`](docs/README.md):
 
-Inclui:
+- `docs/entrega-01-fundamentos.md`
+- `docs/entrega-02-modelagem.md`
+- `docs/entrega-03-base-funcional.md`
+- `docs/entrega-04-consultas-operacoes.md`
+- `docs/entrega-05-arquitetura-distribuida.md`
+- `docs/entrega-final.md` — documento consolidado e roteiro de apresentação
 
-- Estrutura dos dados
-- Representacao de usuarios
-- Representacao de posts
-- Representacao de comentarios
-- Representacao de curtidas
-- Justificativa das decisoes
-- Relacao com NoSQL, Big Data 5Vs e bancos distribuidos
-
-A interface tambem possui a aba `Modelagem`, com uma representacao visual do grafo.
-
-## Entrega 3: Base funcional
-
-Arquivos principais:
-
-- `cypher/01_schema.cypher`
-- `cypher/02_seed.cypher`
-- `cypher/05_validacao.cypher`
-
-A base inicial possui:
-
-- 10 usuarios
-- 20 posts
-- 20 comentarios
-- 25 curtidas
-- 33 relacoes `SEGUE`
-
-## Entrega 4: Consultas e operacoes
-
-Arquivos principais:
-
-- `cypher/03_consultas.cypher`
-- `cypher/04_operacoes.cypher`
-
-Consultas implementadas:
-
-- Listar posts de um usuario
-- Listar comentarios de um post
-- Simular feed cronologico
-- Simular feed por engajamento
-
-Operacoes implementadas:
-
-- Cadastrar usuario
-- Seguir usuario
-- Criar postagem
-- Comentar post
-- Curtir post
-
-A aba `Consultas` da interface executa essas consultas sobre os dados da aplicacao.
-
-## Etapa 5: Distribuicao e arquitetura
-
-A aba `Modelagem` tambem apresenta:
-
-- Como aplicar sharding
-- Como aplicar replicacao
-- Como garantir disponibilidade
-- Como garantir escalabilidade
-- Relacao com Volume, Velocidade, Variedade, Veracidade e Valor
-- Pontos fortes e limitacoes do Neo4j
-
-## Entrega Final
-
-Documento completo para importacao no Notion:
+Os arquivos podem ser copiados ou importados no Notion. A interface também possui as telas de Modelagem e Consultas para apoiar a demonstração.

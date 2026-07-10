@@ -2,11 +2,11 @@
    01. Layout principal: login, shell, sidebar e painel lateral
    ========================================================================== */
 .identity-gate {
+  width: 100%;
   min-height: 100vh;
   min-height: 100dvh;
   display: grid;
-  align-items: center;
-  justify-items: center;
+  place-content: center;
   place-items: center;
   padding: 28px;
   position: relative;
@@ -41,12 +41,11 @@
 }
 
 .identity-card {
-  width: min(1080px, 100%);
+  width: min(1080px, calc(100vw - 56px));
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) 390px;
   align-items: center;
   gap: 18px;
-  margin: auto;
   position: relative;
   z-index: 1;
 }

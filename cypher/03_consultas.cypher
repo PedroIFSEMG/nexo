@@ -81,3 +81,18 @@ RETURN
   (totalCurtidas * 2 + totalComentarios * 3) AS pontuacaoFeed
 ORDER BY pontuacaoFeed DESC, post.criadoEm DESC
 LIMIT 10;
+
+// 5. Buscar usuarios por nome, username ou e-mail.
+// No Neo4j Browser, informe o parametro: :param termo => "ana"
+MATCH (usuario:Usuario)
+WHERE toLower(usuario.nome) CONTAINS toLower($termo)
+   OR toLower(usuario.username) CONTAINS toLower($termo)
+   OR toLower(usuario.email) CONTAINS toLower($termo)
+RETURN
+  usuario.id AS id,
+  usuario.nome AS nome,
+  usuario.username AS username,
+  usuario.email AS email,
+  usuario.cidade AS cidade
+ORDER BY usuario.nome
+LIMIT 20;
